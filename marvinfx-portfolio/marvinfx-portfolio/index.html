@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARVINFX - Development & Trading Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">
+            <img src="assets/images/logo.svg" alt="MARVINFX">
+            <span class="tagline">...In profit and technology, we believe!</span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#developer">Development</a></li>
+            <li><a href="#trading">Trading</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to MARVINFX</h1>
+            <h2>Development & Trading Excellence</h2>
+            <div class="cta-buttons">
+                <a href="#developer" class="btn primary">View Development Work</a>
+                <a href="#trading" class="btn secondary">Explore Trading</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-img">
+                    <img src="assets/images/profile.jpg" alt="Profile Picture">
+                </div>
+                <div class="about-text">
+                    <h3>Full-Stack Developer & Forex Trader</h3>
+                    <p>With expertise in both software development and financial markets, I bring a unique perspective to creating technology solutions while managing successful trading strategies.</p>
+                    <div class="skills">
+                        <div class="skill-category">
+                            <h4>Development Skills</h4>
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Node.js</span>
+                        </div>
+                        <div class="skill-category">
+                            <h4>Trading Skills</h4>
+                            <span class="skill-tag">Technical Analysis</span>
+                            <span class="skill-tag">Risk Management</span>
+                            <span class="skill-tag">Price Action</span>
+                            <span class="skill-tag">Market Psychology</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section id="developer" class="developer">
+        <div class="container">
+            <h2 class="section-title">Development Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="assets/images/project1.jpg" alt="Project 1">
+                    <h3>E-Commerce Platform</h3>
+                    <p>Full-stack e-commerce solution with React and Node.js</p>
+                    <div class="project-links">
+                        <a href="#" class="btn-small">Live Demo</a>
+                        <a href="#" class="btn-small">GitHub</a>
+                    </div>
+                </div>
+                <!-- Add more project cards as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Section -->
+    <section id="trading" class="trading">
+        <div class="container">
+            <h2 class="section-title">Trading Analytics</h2>
+            <div class="trading-stats">
+                <div class="stat-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Win Rate</h3>
+                    <p>68%</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-balance-scale"></i>
+                    <h3>Risk/Reward</h3>
+                    <p>1:2.5</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-calendar-check"></i>
+                    <h3>Trading Experience</h3>
+                    <p>5+ Years</p>
+                </div>
+            </div>
+            <!-- TradingView Widget -->
+            <div class="tradingview-widget-container">
+                <div id="tradingview_chart"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>contact@marvinfx.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+1 234 567 8900</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <p>New York, NY</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="assets/images/logo.svg" alt="MARVINFX">
+                <p class="tagline">...In profit and technology, we believe!</p>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-tradingview"></i></a>
+            </div>
+            <p class="copyright">&copy; 2025 MARVINFX. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
