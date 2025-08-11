@@ -7,8 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // Clone navigation links for mobile menu
   const navLinks = document.querySelector(".md\\:flex").cloneNode(true);
   navLinks.className = "flex flex-col items-center py-4 space-y-4";
-  
-  
+
   // Update link colors for better visibility on gradient
   navLinks.querySelectorAll("a").forEach((link) => {
     link.className =
@@ -74,4 +73,16 @@ document.addEventListener("DOMContentLoaded", function () {
       });
     });
   });
+    function sendToWhatsApp(event) {
+            event.preventDefault();
+            var name = document.getElementById('name').value.trim();
+            var email = document.getElementById('email').value.trim();
+            var message = document.getElementById('message').value.trim();
+            var phoneNumber = '2349032487419'; // WhatsApp number without '+'
+            var text = encodeURIComponent(
+                'Name: ' + name + '\nEmail: ' + email + '\nMessage: ' + message
+            );
+            var url = 'https://wa.me/' + phoneNumber + '?text=' + text;
+            window.open(url, '_blank');
+        }
 });

@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MARVINFX - Development & Trading Portfolio</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/ios-fixes.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
+
 <body class="font-sans text-gray-800">
     <!-- Navigation -->
     <nav class="flex justify-between items-center pt-4 pb-4 px-[5%] bg-[#2a2a2a] w-full">
@@ -14,14 +17,45 @@
             <img src="assets/images/logo.svg" alt="MARVINFX" class="h-12">
             <span class="text-[#ffd700] italic hidden md:block">...In profit and technology, we believe!</span>
         </div>
-        
+
         <ul class="hidden md:flex gap-8">
-            <li><a href="#home" class="text-white hover:text-[#ffd700] transition-colors">Home</a></li>
-            <li><a href="#about" class="text-white hover:text-[#ffd700] transition-colors">About</a></li>
-            <li><a href="#developer" class="text-white hover:text-[#ffd700] transition-colors">Development</a></li>
-            <li><a href="#trading" class="text-white hover:text-[#ffd700] transition-colors">Trading</a></li>
-            <li><a href="#portfolio" class="text-white hover:text-[#ffd700] transition-colors">Portfolio</a></li>
-            <li><a href="#contact" class="text-white hover:text-[#ffd700] transition-colors">Contact</a></li>
+            <li><a href="#home" class="text-white text-lg font-bold relative group">
+                    <span class="relative inline-block transition-colors duration-300 hover:text-[#ffd700]">Home
+                        <span
+                            class="absolute left-0 bottom-0 w-full h-0.5 bg-[#ffd700] transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-center"></span>
+                    </span>
+                </a></li>
+            <li><a href="#about" class="text-white text-lg font-bold relative group">
+                    <span class="relative inline-block transition-colors duration-300 hover:text-[#ffd700]">About
+                        <span
+                            class="absolute left-0 bottom-0 w-full h-0.5 bg-[#ffd700] transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-center"></span>
+                    </span>
+                </a></li>
+            <li><a href="#development" class="text-white text-lg font-bold relative group">
+                    <span class="relative inline-block transition-colors duration-300 hover:text-[#ffd700]">Development
+                        <span
+                            class="absolute left-0 bottom-0 w-full h-0.5 bg-[#ffd700] transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-center"></span>
+                    </span>
+                </a></li>
+            <li><a href="#trading" class="text-white text-lg font-bold relative group">
+                    <span class="relative inline-block transition-colors duration-300 hover:text-[#ffd700]">Trading
+                        <span
+                            class="absolute left-0 bottom-0 w-full h-0.5 bg-[#ffd700] transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-center"></span>
+                    </span>
+                </a></li>
+            <li><a href="#portfolio" class="text-white text-lg font-bold relative group">
+                    <span class="relative inline-block transition-colors duration-300 hover:text-[#ffd700]">Portfolio
+                        <span
+                            class="absolute left-0 bottom-0 w-full h-0.5 bg-[#ffd700] transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-center"></span>
+                    </span>
+                </a></li>
+            <li><a href="#contact" class="text-white text-lg font-bold relative group">
+                    <span class="relative inline-block transition-colors duration-300 hover:text-[#ffd700]">Contact
+                        <span
+                            class="absolute left-0 bottom-0 w-full h-0.5 bg-[#ffd700] transform scale-x-0 transition-transform duration-300 group-hover:scale-x-100 origin-center"></span>
+                    </span>
+                </a>
+            </li>
         </ul>
 
         <button class="md:hidden space-y-2">
@@ -32,7 +66,7 @@
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="min-h-screen flex items-center justify-center text-center relative z-0 bg-cover bg-center bg-fixed" 
+    <!-- <section id="home" class="min-h-screen flex items-center justify-center text-center relative z-0 bg-cover bg-center bg-fixed" 
              style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/hero-bg.jpg')">
         <div class="max-w-4xl px-4 animate-fade-in">
             <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 animate-slide-down">Welcome to MARVINFX</h1>
@@ -41,147 +75,240 @@
                 <a href="#developer" class="px-8 py-4 bg-[#ffd700] text-primary font-semibold uppercase tracking-wide rounded-full hover:bg-opacity-90 transition-all">View Development Work</a>
                 <a href="#trading" class="px-8 py-4 border-2 border-[#ffd700] text-[#ffd700] font-semibold uppercase tracking-wide rounded-full hover:bg-secondary hover:text-primary transition-all">Explore Trading</a>
             </div>
+        </div> -->
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen w-full">
+        <!-- Background div with fixed positioning -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat z-0"
+            style="background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/images/hero-bg.jpg');">
+        </div>
+        <!-- Content with proper z-index -->
+        <div class="relative z-10 flex items-center justify-center min-h-screen">
+            <div class="max-w-4xl px-4 text-center">
+                <h1 class="text-5xl md:text-6xl font-bold text-white mb-6 animate-slide-down">Welcome to MARVINFX</h1>
+                <h2 class="text-2xl md:text-3xl text-[#ffd700] mb-10 animate-slide-up">Development & Trading Excellence
+                </h2>
+                <!-- ...rest of the content... -->
+            </div>
+        </div>
+    </section>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-4xl font-bold text-center text-primary mb-16">About Me</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+                <div class="md:col-span-1">
+                    <img src="assets/images/profile.jpg" alt="Profile Picture"
+                        class="rounded-lg shadow-xl w-full max-w-sm mx-auto hover:scale-105 transition-transform duration-300">
+                </div>
+                <div class="md:col-span-2 space-y-6">
+                    <h3 class="text-2xl font-semibold text-primary">Full-Stack Developer & Forex Trader</h3>
+                    <p class="text-gray-700 leading-relaxed">With expertise in both software development and financial
+                        markets, I bring a unique perspective to creating technology solutions while managing successful
+                        trading strategies.</p>
+
+                    <div class="space-y-8">
+                        <div class="space-y-4">
+                            <h4 class="text-lg font-semibold text-primary">Development Skills</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">HTML</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">CSS</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">JavaScript</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">React</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">Node.js</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">WordPress</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">PHP</span>
+                            </div>
+                        </div>
+                        <div class="space-y-4">
+                            <h4 class="text-lg font-semibold text-primary">Trading Skills</h4>
+                            <div class="flex flex-wrap gap-2">
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">Technical
+                                    Analysis</span>
+                                <span class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">Risk
+                                    Management</span>
+                                <span class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">Price
+                                    Action</span>
+                                <span
+                                    class="px-4 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium">Market
+                                    Psychology</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-   <!-- About Section -->
-<section id="about" class="py-20 bg-gray-50">
-    <div class="container mx-auto px-4 max-w-6xl">
-        <h2 class="text-4xl font-bold text-center text-primary mb-16">About Me</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
-            <div class="md:col-span-1">
-                <img src="assets/images/profile.jpg" alt="Profile Picture" 
-                     class="rounded-lg shadow-xl w-full max-w-sm mx-auto hover:scale-105 transition-transform duration-300">
-            </div>
-            <div class="md:col-span-2 space-y-6">
-                <h3 class="text-2xl font-semibold text-primary">Full-Stack Developer & Forex Trader</h3>
-                <p class="text-gray-700 leading-relaxed">With expertise in both software development and financial markets, I bring a unique perspective to creating technology solutions while managing successful trading strategies.</p>
-                
-                <div class="space-y-8">
-                    <div class="space-y-4">
-                        <h4 class="text-lg font-semibold text-primary">Development Skills</h4>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">HTML</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">CSS</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">JavaScript</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">React</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">Node.js</span>
-                        </div>
-                    </div>
-                    <div class="space-y-4">
-                        <h4 class="text-lg font-semibold text-primary">Trading Skills</h4>
-                        <div class="flex flex-wrap gap-2">
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">Technical Analysis</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">Risk Management</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">Price Action</span>
-                            <span class="px-4 py-2 bg-secondary text-primary rounded-full text-sm font-medium">Market Psychology</span>
+    <!-- Developer Section -->
+    <section id="developer" class="py-20 bg-cover bg-center bg-fixed relative"
+        style="background-image: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)), url('../assets/images/dev-bg.jpg')">
+        <div class="container mx-auto px-4 max-w-6xl relative z-10">
+            <h2 class="text-4xl font-bold text-center text-white mb-16">Development Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div
+                    class="bg-white/5 backdrop-blur-sm rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border border-white/10">
+                    <img src="assets/images/dev.jpg" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-semibold text-[#ffd700]">E-Commerce Platform</h3>
+                        <p class="text-gray-300">Full-stack e-commerce solution with React and Node.js</p>
+                        <div class="flex gap-4">
+                            <a href="#"
+                                class="px-6 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium hover:bg-white transition-colors">Live
+                                Demo</a>
+                            <a href="#"
+                                class="px-6 py-2 border-2 border-[#ffd700] text-[#ffd700] rounded-full text-sm font-medium hover:bg-white hover:text-[#1b1b18] transition-colors">GitHub</a>
                         </div>
                     </div>
                 </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Developer Section -->
-<section id="developer" class="py-20 bg-cover bg-center bg-fixed relative" style="background-image: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)), url('../assets/images/dev-bg.jpg')">
-    <div class="container mx-auto px-4 max-w-6xl relative z-10">
-        <h2 class="text-4xl font-bold text-center text-white mb-16">Development Projects</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="bg-white/5 backdrop-blur-sm rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border border-white/10">
-                <img src="assets/images/project1.jpg" alt="Project 1" class="w-full h-48 object-cover">
-                <div class="p-6 space-y-4">
-                    <h3 class="text-xl font-semibold text-secondary">E-Commerce Platform</h3>
-                    <p class="text-gray-300">Full-stack e-commerce solution with React and Node.js</p>
-                    <div class="flex gap-4">
-                        <a href="#" class="px-6 py-2 bg-secondary text-primary rounded-full text-sm font-medium hover:bg-white transition-colors">Live Demo</a>
-                        <a href="#" class="px-6 py-2 border-2 border-secondary text-secondary rounded-full text-sm font-medium hover:bg-secondary hover:text-primary transition-colors">GitHub</a>
+                <div
+                    class="bg-white/5 backdrop-blur-sm rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border border-white/10">
+                    <img src="assets/images/sch.jpg" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-semibold text-[#ffd700]">School Portal</h3>
+                        <p class="text-gray-300">Full-stack School Result Portal with Php Laravel and Wordpress</p>
+                        <div class="flex gap-4">
+                            <a href="#"
+                                class="px-6 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium hover:bg-white transition-colors">Live
+                                Demo</a>
+                            <a href="#"
+                                class="px-6 py-2 border-2 border-[#ffd700] text-[#ffd700] rounded-full text-sm font-medium hover:bg-white hover:text-[#1b1b18] transition-colors">GitHub</a>
+                        </div>
                     </div>
                 </div>
-            </div>
-            <!-- Add more project cards as needed -->
-        </div>
-    </div>
-</section>
-
-<!-- Trading Section -->
-<section id="trading" class="py-20 bg-gray-50">
-    <div class="container mx-auto px-4 max-w-6xl">
-        <h2 class="text-4xl font-bold text-center text-primary mb-16">Trading Analytics</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            <div class="bg-white p-8 rounded-xl shadow-lg text-center space-y-4">
-                <i class="fas fa-chart-line text-4xl text-secondary"></i>
-                <h3 class="text-xl font-semibold text-primary">Win Rate</h3>
-                <p class="text-3xl font-bold text-secondary">68%</p>
-            </div>
-            <div class="bg-white p-8 rounded-xl shadow-lg text-center space-y-4">
-                <i class="fas fa-balance-scale text-4xl text-secondary"></i>
-                <h3 class="text-xl font-semibold text-primary">Risk/Reward</h3>
-                <p class="text-3xl font-bold text-secondary">1:2.5</p>
-            </div>
-            <div class="bg-white p-8 rounded-xl shadow-lg text-center space-y-4">
-                <i class="fas fa-calendar-check text-4xl text-secondary"></i>
-                <h3 class="text-xl font-semibold text-primary">Trading Experience</h3>
-                <p class="text-3xl font-bold text-secondary">5+ Years</p>
-            </div>
-        </div>
-        <div class="w-full h-[600px] bg-white rounded-xl shadow-lg overflow-hidden">
-            <div id="tradingview_chart" class="w-full h-full"></div>
-        </div>
-    </div>
-</section>
-
-<!-- Contact Section -->
-<section id="contact" class="py-20 bg-white">
-    <div class="container mx-auto px-4 max-w-6xl">
-        <h2 class="text-4xl font-bold text-center text-primary mb-16">Get In Touch</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
-            <div class="bg-primary rounded-xl p-8 text-white space-y-8">
-                <div class="flex items-center gap-4">
-                    <i class="fas fa-envelope text-secondary text-2xl"></i>
-                    <p>contact@marvinfx.com</p>
+                <div
+                    class="bg-white/5 backdrop-blur-sm rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl border border-white/10">
+                    <img src="assets/images/map.jpg" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6 space-y-4">
+                        <h3 class="text-xl font-semibold text-[#ffd700]">Location Tracker</h3>
+                        <p class="text-gray-300">Location tracker map</p>
+                        <div class="flex gap-4">
+                            <a href="#"
+                                class="px-6 py-2 bg-[#ffd700] text-primary rounded-full text-sm font-medium hover:bg-white transition-colors">Live
+                                Demo</a>
+                            <a href="#"
+                                class="px-6 py-2 border-2 border-[#ffd700] text-[#ffd700] rounded-full text-sm font-medium hover:bg-white hover:text-[#1b1b18] transition-colors">GitHub</a>
+                        </div>
+                    </div>
                 </div>
-                <div class="flex items-center gap-4">
-                    <i class="fas fa-phone text-secondary text-2xl"></i>
-                    <p>+1 234 567 8900</p>
+                <!-- Add more project cards as needed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Trading Section -->
+    <section id="trading" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-4xl font-bold text-center text-primary mb-16">Trading Analytics</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-black p-8 rounded-xl shadow-lg text-center space-y-4">
+                    <i class="fas fa-chart-line text-4xl text-[#ffd700]"></i>
+                    <h3 class="text-xl font-semibold text-[#ffd700]">Win Rate</h3>
+                    <p class="text-3xl font-bold text-[#ffd700]">68%</p>
                 </div>
-                <div class="flex items-center gap-4">
-                    <i class="fas fa-location-dot text-secondary text-2xl"></i>
-                    <p>New York, NY</p>
+                <div class="bg-black p-8 rounded-xl shadow-lg text-center space-y-4">
+                    <i class="fas fa-balance-scale text-4xl text-[#ffd700]"></i>
+                    <h3 class="text-xl font-semibold text-[#ffd700]">Risk/Reward</h3>
+                    <p class="text-3xl font-bold text-[#ffd700]">1:2.5</p>
+                </div>
+                <div class="bg-black p-8 rounded-xl shadow-lg text-center space-y-4">
+                    <i class="fas fa-calendar-check text-4xl text-[#ffd700]"></i>
+                    <h3 class="text-xl font-semibold text-[#ffd700]">Trading Experience</h3>
+                    <p class="text-3xl font-bold text-[#ffd700]">5+ Years</p>
                 </div>
             </div>
-            <form class="md:col-span-2 space-y-6">
-                <input type="text" placeholder="Your Name" required 
-                    class="w-full p-4 rounded-lg border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-colors">
-                <input type="email" placeholder="Your Email" required 
-                    class="w-full p-4 rounded-lg border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-colors">
-                <textarea placeholder="Your Message" required rows="6"
-                    class="w-full p-4 rounded-lg border border-gray-200 focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-colors"></textarea>
-                <button type="submit" 
-                    class="px-8 py-4 bg-secondary text-primary font-semibold rounded-full hover:bg-opacity-90 transition-colors">
-                    Send Message
-                </button>
-            </form>
+            <!-- <div class="w-full h-[50vh] bg-white rounded-xl shadow-lg overflow-hidden">
+                <div id="tradingview_chart" class="w-full h-full"></div>
+            </div> -->
+            <!-- <script type="text/javascript" src="https://s3.tradingview.com/tv.js"></script>
+            <script type="text/javascript">
+                new TradingView.widget({
+                    "container_id": "tradingview_chart",
+                    "width": "100%",
+                    "height": "100%",
+                    "symbol": "FX:EURUSD",
+                    "interval": "D",
+                    "timezone": "Etc/UTC",
+                    "theme": "light",
+                    "style": "1",
+                    "locale": "en",
+                    "toolbar_bg": "#f1f3f6",
+                    "enable_publishing": false,
+                    "allow_symbol_change": true,
+                    "hide_top_toolbar": false,
+                    "hide_legend": false,
+                    "save_image": false,
+                    "studies": [],
+                });
+            </script> -->
         </div>
-    </div>
-</section>
+    </section>
 
-<!-- Footer -->
-<footer class="bg-primary py-12 text-white">
-    <div class="container mx-auto px-4 max-w-6xl text-center space-y-8">
-        <div class="flex justify-center items-center gap-4">
-            <img src="assets/images/logo.svg" alt="MARVINFX" class="h-16">
-            <p class="text-secondary italic">...In profit and technology, we believe!</p>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-black">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-4xl font-bold text-center text-[#ffd700] mb-16">Get In Touch</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="bg-black rounded-xl p-8 text-[#ffd700] space-y-8">
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-envelope text-[#ffd700] text-2xl"></i>
+                        <p>contact@marvinfx.com</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-phone text-[#ffd700] text-2xl"></i>
+                        <p>+2349032487419</p>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-location-dot text-[#ffd700] text-2xl"></i>
+                        <p>Enugu State, Nigeria.</p>
+                    </div>
+                </div>
+                <form class="md:col-span-2 space-y-6" id="whatsappForm" onsubmit="sendToWhatsApp(event)">
+                    <input type="text" id="name" placeholder="Your Name" required
+                        class="w-full p-4 rounded-lg border border-[#ffd700] focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-colors">
+                    <input type="email" id="email" placeholder="Your Email" required
+                        class="w-full p-4 rounded-lg border border-[#ffd700] focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-colors">
+                    <textarea id="message" placeholder="Your Message" required rows="6"
+                        class="w-full p-4 rounded-lg border border-[#ffd700] focus:border-secondary focus:ring-2 focus:ring-secondary focus:outline-none transition-colors"></textarea>
+                    <button type="submit"
+                        class="flex items-center justify-center gap-2 px-8 py-4 bg-[#ffd700] text-primary font-semibold rounded-full hover:bg-opacity-90 transition-colors">
+                        <i class="fab fa-whatsapp text-xl"></i>
+                        Send via WhatsApp
+                    </button>
+                </form>
+            </div>
         </div>
-        <div class="flex justify-center gap-8 text-2xl">
-            <a href="#" class="text-white hover:text-secondary transition-colors"><i class="fab fa-github"></i></a>
-            <a href="#" class="text-white hover:text-secondary transition-colors"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="text-white hover:text-secondary transition-colors"><i class="fab fa-linkedin"></i></a>
-            <a href="#" class="text-white hover:text-secondary transition-colors"><i class="fab fa-tradingview"></i></a>
+    </section>
+    <hr class=" border-[#ffd700] border-2">
+    <!-- Footer -->
+    <footer class="bg-black py-12 text-white">
+        <div class="container mx-auto px-4 max-w-6xl text-center space-y-8">
+            <div class="flex justify-center items-center gap-4">
+                <img src="assets/images/logo.svg" alt="MARVINFX" class="h-16">
+                <p class="text-secondary italic">...In profit and technology, we believe!</p>
+            </div>
+            <div class="flex justify-center gap-8 text-2xl">
+                <a href="https://github.com/Kingmarvin1" target="_blank" class="text-white hover:text-secondary transition-colors"><i class="fab fa-github"></i></a>
+                <a href="https://x.com/thatlaptopboy_?s=21" target="_blank" class="text-white hover:text-secondary transition-colors"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white hover:text-secondary transition-colors"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="#" class="text-white hover:text-secondary transition-colors"><i
+                        class="fab fa-tradingview"></i></a>
+            </div>
+            <p class="text-gray-400">&copy; 2025 MARVINFX. All rights reserved.</p>
         </div>
-        <p class="text-gray-400">&copy; 2025 MARVINFX. All rights reserved.</p>
-    </div>
-</footer>
+    </footer>
     <script src="js/main.js"></script>
 </body>
+
 </html>
